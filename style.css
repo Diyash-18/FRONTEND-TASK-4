@@ -130,7 +130,7 @@ tbody tr:hover{
     font-style:italic;
 }
 
-@@media(max-width:768px){
+@media(max-width:768px){
 
     body{
         padding:15px;
